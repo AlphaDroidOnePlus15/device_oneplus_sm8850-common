@@ -3,7 +3,6 @@
 // SPDX-License-Identifier: Apache-2.0
 //
 
-<<<<<<< HEAD
 filegroup {
     name: "rildb_config_sql_files",
     srcs: [
@@ -11,18 +10,13 @@ filegroup {
     ],
 }
 
-=======
->>>>>>> f4e152e (sm8850-common: Generate qcrilNr.db during build)
 genrule {
     name: "qcril_config_database",
     enabled: true,
     srcs: [
         "//vendor/oneplus/sm8850-common:proprietary_rildb_config_sql_files",
         "//vendor/oneplus/sm8850-common:proprietary_rildb_other_sql_files",
-<<<<<<< HEAD
         ":rildb_config_sql_files",
-=======
->>>>>>> f4e152e (sm8850-common: Generate qcrilNr.db during build)
     ],
     tools: [
         "generate_qcril_db",
@@ -36,11 +30,8 @@ prebuilt_etc {
     filename: "qcrilNr.db",
     src: ":qcril_config_database",
     relative_install_path: "qcril_database",
-<<<<<<< HEAD
     required: [
         "0016.1_config.sql",
     ],
-=======
->>>>>>> f4e152e (sm8850-common: Generate qcrilNr.db during build)
     vendor: true,
 }
