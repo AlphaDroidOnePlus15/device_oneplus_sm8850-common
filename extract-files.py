@@ -39,15 +39,6 @@ lib_fixups: lib_fixups_user_type = {
         'libolc_vnd',
         'libosensenativeproxy_client',
         'libPanelChaplin',
-<<<<<<< HEAD
-        'libpwirisfeature',
-        'vendor.pixelworks.hardware.display@1.0',
-        'vendor.pixelworks.hardware.display@1.1',
-        'vendor.pixelworks.hardware.display@1.2',
-        'vendor.pixelworks.hardware.feature@1.0',
-        'vendor.pixelworks.hardware.feature@1.1',
-=======
->>>>>>> 566427d (sm8850-common: Update from OOS 11.A.51)
         'vendor.qti.ImsRtpService-V2-ndk',
         'vendor.qti.diaghal-V1-ndk',
         'vendor.qti.hardware.dpmaidlservice-V1-ndk',
@@ -107,14 +98,11 @@ blob_fixups: blob_fixups_user_type = {
     'vendor/bin/vendor_modprobe.sh': blob_fixup()
         .regex_replace(r'\n.*OPLUS_FEATURE_WIFI_FTM[\s\S]*?OPLUS_FEATURE_WIFI_FTM.*\n', ''),
     (
-<<<<<<< HEAD
-=======
         'vendor/bin/hw/vendor.qti.media.c2@1.0-service',
         'vendor/bin/hw/vendor.qti.media.c2audio@1.0-service',
     ): blob_fixup()
         .replace_needed('android.hardware.media.c2-V1-ndk.so', 'android.hardware.media.c2-V2-ndk.so'),
     (
->>>>>>> 566427d (sm8850-common: Update from OOS 11.A.51)
         'vendor/etc/media_codecs_canoe_sku3.xml',
         'vendor/etc/media_codecs_canoe_v2.xml',
     ): blob_fixup()
@@ -173,7 +161,12 @@ blob_fixups: blob_fixups_user_type = {
         .replace_needed('vendor.qti.hardware.display.config-V11-ndk.so', 'vendor.qti.hardware.display.config-V13-ndk.so'),
     'vendor/lib64/libqcodec2_core.so': blob_fixup()
         .replace_needed('android.hardware.graphics.common-V5-ndk.so', 'android.hardware.graphics.common-V7-ndk.so'),
+<<<<<<< HEAD
 >>>>>>> 566427d (sm8850-common: Update from OOS 11.A.51)
+=======
+    'vendor/usr/keylayout/gpio-keys.kl': blob_fixup()
+        .add_line_if_missing('key 735   ASSIST'),
+>>>>>>> 218b597 (sm8850-common: Assign programmable key to assistant)
 }  # fmt: skip
 
 module = ExtractUtilsModule(
