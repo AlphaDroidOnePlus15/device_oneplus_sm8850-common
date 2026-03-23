@@ -1,9 +1,5 @@
 ## All proprietary files from this list, unless pinned and noted otherwise,
-<<<<<<< HEAD
-## are from OnePlus 15R (CPH2767_16.0.9.401(EX01)).
-=======
 ## are from OnePlus 15R (CPH2767_16.0.10.500(EX01)).
->>>>>>> 566427d (sm8850-common: Update from OOS 11.A.51)
 
 # CNE
 vendor/app/CACertService/CACertService.apk
@@ -119,22 +115,6 @@ vendor/lib64/libnicm_vh.so
 vendor/lib64/libqcmaputils.so
 vendor/lib64/libqdi.so
 vendor/lib64/vendor.qti.hardware.embmsslaidl-V2-ndk.so
-<<<<<<< HEAD
-
-# Data (IPACM)
-vendor/bin/ipacm
-vendor/bin/ipacm-diag
-vendor/etc/init/ipacm-diag.rc
-vendor/etc/init/ipacm.rc
-vendor/etc/vintf/manifest/vendor.qti.hardware.tetheroffload.service.xml
-vendor/etc/IPACM_Filter_cfg.xml
-vendor/etc/IPACM_cfg.xml
-vendor/lib64/libipanat.so
-vendor/lib64/libnetfilter_conntrack.so
-vendor/lib64/libnfnetlink.so
-vendor/lib64/liboffloadhal.so
-=======
->>>>>>> 566427d (sm8850-common: Update from OOS 11.A.51)
 
 # DPM
 system_ext/bin/dpmd
@@ -389,6 +369,9 @@ vendor/bin/qtisetprop
 vendor/etc/init/qcrilNrd.rc
 vendor/etc/init/qms.rc
 <<<<<<< HEAD
+<<<<<<< HEAD
+=======
+>>>>>>> f4e152e (sm8850-common: Generate qcrilNr.db during build)
 vendor/etc/qcril_database/upgrade/config/0006.0_config.sql;FILEGROUP=proprietary_rildb_config_sql_files
 vendor/etc/qcril_database/upgrade/config/0007.0_config.sql;FILEGROUP=proprietary_rildb_config_sql_files
 vendor/etc/qcril_database/upgrade/config/0008.0_config.sql;FILEGROUP=proprietary_rildb_config_sql_files
@@ -417,6 +400,7 @@ vendor/etc/qcril_database/upgrade/other/0013_version_update_ecc_table.sql;FILEGR
 vendor/etc/qcril_database/upgrade/other/0014_version_update_modules.sql;FILEGROUP=proprietary_rildb_other_sql_files
 vendor/etc/qcril_database/upgrade/other/0015_version_add_iccid_clir_pref_table.sql;FILEGROUP=proprietary_rildb_other_sql_files
 vendor/etc/qcril_database/upgrade/other/0016_version_update_ecc_table.sql;FILEGROUP=proprietary_rildb_other_sql_files
+<<<<<<< HEAD
 =======
 vendor/etc/qcril_database/upgrade/config/0006.0_config.sql
 vendor/etc/qcril_database/upgrade/config/0007.0_config.sql
@@ -448,6 +432,8 @@ vendor/etc/qcril_database/upgrade/other/0015_version_add_iccid_clir_pref_table.s
 vendor/etc/qcril_database/upgrade/other/0016_version_update_ecc_table.sql
 vendor/etc/qcril_database/qcrilNr.db
 >>>>>>> 566427d (sm8850-common: Update from OOS 11.A.51)
+=======
+>>>>>>> f4e152e (sm8850-common: Generate qcrilNr.db during build)
 vendor/etc/seccomp_policy/qcrilnr@2.0.policy
 vendor/etc/seccomp_policy/qms.policy
 vendor/etc/vintf/manifest/android.hardware.radio.config.xml
