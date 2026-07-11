@@ -30,10 +30,6 @@
 # ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 #=============================================================================
 
-<<<<<<< HEAD
-<<<<<<<< HEAD:init/init.kernel.post_boot-memory.sh
-=======
->>>>>>> 566427d (sm8850-common: Update from OOS 11.A.51)
 function configure_zram_parameters() {
 	MemTotalStr=`cat /proc/meminfo | grep MemTotal`
 	MemTotal=${MemTotalStr:16:8}
@@ -170,23 +166,12 @@ function configure_vm_params() {
 
 function configure_memory_parameters() {
 	# Set Memory parameters.
-<<<<<<< HEAD
 	configure_zram_parameters
 	configure_read_ahead_kb_values
 	configure_thp
 	# Enabling or disabling thp will reset the value of min_free_kbytes
 	# Call configure_vm_params after THP configuration
 	configure_vm_params
-=======
-	# comment config_zram and config_thp, use oplus customize config
-	#configure_zram_parameters
-	configure_read_ahead_kb_values
-	#configure_thp
-	# Enabling or disabling thp will reset the value of min_free_kbytes
-	# Call configure_vm_params after THP configuration
-	# removed by oplus mm
-	#configure_vm_params
->>>>>>> 566427d (sm8850-common: Update from OOS 11.A.51)
 
 	echo 100 > /proc/sys/vm/swappiness
 
@@ -219,32 +204,3 @@ function configure_memory_parameters() {
 }
 
 configure_memory_parameters
-<<<<<<< HEAD
-========
-if [ -f /sys/devices/soc0/soc_id ]; then
-	platformid=`cat /sys/devices/soc0/soc_id`
-fi
-
-case "$platformid" in
-	"660"|"661"|"704"|"722"|"723"|"743")
-		# pass as an argument the number of max clusters supported
-		/vendor/bin/sh /vendor/bin/init.kernel.post_boot-canoe.sh 2
-		;;
-	"685"|"727")
-		# pass as an argument the number of max clusters supported
-		/vendor/bin/sh /vendor/bin/init.kernel.post_boot-alor.sh 2
-		;;
-	*)
-		echo "***WARNING***: Invalid SoC ID\n\t No postboot settings applied!!\n"
-		;;
-esac
-
-version_mode=`getprop ro.oplus.image.my_engineering.type`
-
-
-if [ $version_mode != "release" ]; then
-	/vendor/bin/sh /vendor/bin/init.qti.kernel.debug-ftrace.sh
-fi
->>>>>>>> 566427d (sm8850-common: Update from OOS 11.A.51):init/init.kernel.post_boot.sh
-=======
->>>>>>> 566427d (sm8850-common: Update from OOS 11.A.51)
