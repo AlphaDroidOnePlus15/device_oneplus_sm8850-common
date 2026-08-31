@@ -4,6 +4,10 @@
 # SPDX-License-Identifier: Apache-2.0
 #
 
+#PRODUCT_CHECK_PREBUILT_MAX_PAGE_SIZE := false
+include vendor/RedLintu16/RedLintu16.mk
+#$(call inherit-product, vendor/RedLintu16/SourceCode/RedLock/aosp/redlock.mk)
+
 # Add common definitions for Qualcomm
 $(call inherit-product, hardware/qcom-caf/common/common.mk)
 
