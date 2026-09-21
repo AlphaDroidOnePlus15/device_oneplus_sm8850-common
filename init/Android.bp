@@ -75,12 +75,54 @@ sh_binary {
 }
 
 sh_binary {
+<<<<<<< HEAD
+=======
+    name: "init.kernel.post_boot-alor_default_6_2.sh",
+    src: "init.kernel.post_boot-alor_default_6_2.sh",
+    vendor: true,
+}
+
+sh_binary {
+    name: "init.kernel.post_boot-canoe_5_1.sh",
+    src: "init.kernel.post_boot-canoe_5_1.sh",
+    vendor: true,
+}
+
+sh_binary {
+    name: "init.kernel.post_boot-canoe_5_2.sh",
+    src: "init.kernel.post_boot-canoe_5_2.sh",
+    vendor: true,
+}
+
+sh_binary {
+    name: "init.kernel.post_boot-canoe_6_1.sh",
+    src: "init.kernel.post_boot-canoe_6_1.sh",
+    vendor: true,
+}
+
+sh_binary {
+    name: "init.kernel.post_boot-canoe_default_6_2.sh",
+    src: "init.kernel.post_boot-canoe_default_6_2.sh",
+    vendor: true,
+}
+
+sh_binary {
+>>>>>>> 566427d (sm8850-common: Update from OOS 11.A.51)
     name: "init.kernel.post_boot-memory.sh",
     src: "init.kernel.post_boot-memory.sh",
     vendor: true,
 }
 
 sh_binary {
+<<<<<<< HEAD
+=======
+    name: "init.kernel.post_boot.sh",
+    src: "init.kernel.post_boot.sh",
+    vendor: true,
+}
+
+sh_binary {
+>>>>>>> 566427d (sm8850-common: Update from OOS 11.A.51)
     name: "init.qcom.early_boot.sh",
     src: "init.qcom.early_boot.sh",
     vendor: true,
