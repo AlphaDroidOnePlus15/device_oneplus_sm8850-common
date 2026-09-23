@@ -95,63 +95,10 @@ blob_fixups: blob_fixups_user_type = {
     'vendor/lib64/libaudioserviceexampleimpl.so': blob_fixup()
         .add_needed('libaudioutils_shim.so')
         .add_needed('libbluetooth_audio_session_aidl_shim.so'),
-    (
-<<<<<<< HEAD
-        'vendor/lib64/hw/android.hardware.bluetooth.audio_sw.so',
-        'vendor/lib64/hw/libaudiocorehal.default.so',
-        'vendor/lib64/hw/libaudiocorehal.qti.so',
-        'vendor/lib64/libaudioplatformconverter.qti.so',
-        'vendor/lib64/libaudioserviceexampleimpl.so',
-        'vendor/lib64/libqtigefar.so',
-        'vendor/lib64/libwfdmmsrc_proprietary.so',
-    ): blob_fixup()
-        .replace_needed('android.hardware.audio.core-V3-ndk.so', 'android.hardware.audio.core-V4-ndk.so'),
-    (
-        'vendor/lib64/hw/android.hardware.bluetooth.audio_sw.so',
-        'vendor/lib64/hw/libaudiocorehal.qti.so',
-        'vendor/lib64/hw/libaudioeffecthal.qti.so',
-        'vendor/lib64/libaudioserviceexampleimpl.so',
-        'vendor/lib64/libqtigefar.so',
-        'vendor/lib64/soundfx/libqcompostprocbundle.so',
-        'vendor/lib64/soundfx/libqcomvisualizer.so',
-        'vendor/lib64/soundfx/libqcomvoiceprocessing.so',
-        'vendor/lib64/soundfx/libvolumelistener.so',
-    ): blob_fixup()
-        .replace_needed('android.media.audio.common.types-V5-ndk.so', 'android.media.audio.common.types-V4-ndk.so'),
-    'vendor/lib64/libaudioserviceexampleimpl.so': blob_fixup()
-        .add_needed('libaudioutils_shim.so')
-        .add_needed('libbluetooth_audio_session_aidl_shim.so'),
-    (
-        'vendor/lib64/libcwb_qcom_aidl.so',
-        'vendor/lib64/libhwcsensor.so',
-        'vendor/lib64/libsdmclient.so',
-    ): blob_fixup()
-        .replace_needed('vendor.qti.hardware.display.config-V11-ndk.so', 'vendor.qti.hardware.display.config-V13-ndk.so'),
-    (
-        'vendor/lib64/libpwirishalwrapper.so',
-        'vendor/lib64/libqcodec2_core.so',
-        'vendor/lib64/libsdmclient.so',
-    ): blob_fixup()
-        .replace_needed('android.hardware.graphics.common-V5-ndk.so', 'android.hardware.graphics.common-V7-ndk.so'),
-    'vendor/lib64/libpwirishalwrapper.so': blob_fixup()
-        .replace_needed('android.hardware.graphics.composer3-V3-ndk.so', 'android.hardware.graphics.composer3-V4-ndk.so'),
-    'vendor/lib64/libsdmcore.so': blob_fixup()
-        .add_needed('libbase.so'),
-    'vendor/usr/keylayout/gpio-keys.kl': blob_fixup()
-        .add_line_if_missing('key 735   ASSIST'),
-=======
-        'vendor/lib64/libcwb_qcom_aidl.so',
-        'vendor/lib64/libhwcsensor.so',
-    ): blob_fixup()
-        .replace_needed('vendor.qti.hardware.display.config-V11-ndk.so', 'vendor.qti.hardware.display.config-V13-ndk.so'),
     'vendor/lib64/libqcodec2_core.so': blob_fixup()
         .replace_needed('android.hardware.graphics.common-V5-ndk.so', 'android.hardware.graphics.common-V7-ndk.so'),
-<<<<<<< HEAD
->>>>>>> 566427d (sm8850-common: Update from OOS 11.A.51)
-=======
     'vendor/usr/keylayout/gpio-keys.kl': blob_fixup()
         .add_line_if_missing('key 735   ASSIST'),
->>>>>>> 218b597 (sm8850-common: Assign programmable key to assistant)
 }  # fmt: skip
 
 module = ExtractUtilsModule(
